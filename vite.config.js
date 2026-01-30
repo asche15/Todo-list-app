@@ -10,5 +10,4 @@ export default defineConfig({
       },
     }),
   ],
-  base: process.env.VITE-BASE-PATH || "/Todo-list-app"
 })
