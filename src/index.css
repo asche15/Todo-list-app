@@ -1,0 +1,126 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+	background: #f6f7fb;
+	color: #1f2937;
+}
+
+#root {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+  flex-direction: column;
+	padding: 40px 16px;
+}
+
+.todo-form {
+	width: min(320px, 100%);
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 16px;
+	padding: 20px;
+	display: grid;
+	gap: 12px;
+	box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+	margin-bottom: 18px;
+}
+
+.todo-form__label {
+	font-weight: 600;
+	color: #111827;
+}
+
+.todo-form__input {
+	width: 100%;
+	padding: 12px 14px;
+	border-radius: 10px;
+	border: 1px solid #d1d5db;
+	font-size: 15px;
+	outline: none;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-form__input:focus {
+	border-color: #6366f1;
+	box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.todo-form__submit {
+	justify-self: start;
+	background: #6366f1;
+	color: #ffffff;
+	border: none;
+	border-radius: 10px;
+	padding: 10px 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.todo-form__submit:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 8px 16px rgba(99, 102, 241, 0.25);
+}
+
+.sublist {
+	width: min(320px, 100%);
+	display: grid;
+	gap: 12px;
+}
+
+.sublist__item {
+	list-style: none;
+	margin: 0;
+	padding: 14px 16px;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 14px;
+	width: 100%;
+	display: grid;
+	grid-template-columns: 1fr auto auto;
+	align-items: center;
+	gap: 12px;
+	box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.sublist__text {
+	font-size: 15px;
+	color: #111827;
+	display: block;
+	width: 100%;
+}
+
+.sublist__text--done {
+	color: #6b7280;
+}
+
+.sublist__text del {
+	display: block;
+	text-decoration: line-through;
+}
+
+.sublist__check {
+	width: 18px;
+	height: 18px;
+	accent-color: #22c55e;
+	cursor: pointer;
+}
+
+.sublist__delete {
+	background: #ef4444;
+	color: #ffffff;
+	border: none;
+	border-radius: 10px;
+	padding: 8px 12px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.sublist__delete:hover {
+	background: #dc2626;
+}
